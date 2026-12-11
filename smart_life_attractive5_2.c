@@ -1927,14 +1927,14 @@ int operation()
 {
     int c;
 
-    printf("\n+----------------------------------------------------------+\n");
-    printf("|                 OPERATION COMPLETE                      |\n");
+    printf("\n+--------------------------------------------------------+\n");
+    printf("|                 OPERATION COMPLETE                       |\n");
     printf("+----------------------------------------------------------+\n");
     printf("|                                                          |\n");
     printf("|  Operation completed successfully.                       |\n");
     printf("|                                                          |\n");
-    printf("|  1. Return to Main Menu                                 |\n");
-    printf("|  0. Exit                                                |\n");
+    printf("|  1. Return to Main Menu                                  |\n");
+    printf("|  0. Exit                                                 |\n");
     printf("|                                                          |\n");
     printf("+----------------------------------------------------------+\n");
     printf("Enter choice: ");
@@ -1951,28 +1951,28 @@ int operation()
 
 void dashboard()
 {
-    printf("\n+----------------------------------------------------------+\n");
-    printf("|                  SMART LIFE SYSTEM                      |\n");
-    printf("|                    DASHBOARD                            |\n");
+    printf("\n+--------------------------------------------------------+\n");
+    printf("|                  SMART LIFE SYSTEM                       |\n");
+    printf("|                    DASHBOARD                             |\n");
     printf("+----------------------------------------------------------+\n");
     printf("|                                                          |\n");
-    printf("|  STUDENT                                                |\n");
-    printf("|  1. Attendance       2. Mark Analysis                   |\n");
+    printf("|                STUDENT                                   |\n");
+    printf("|  1. Attendance       2. Mark Analysis                    |\n");
     printf("|  3. Library          4. Main Examination                 |\n");
     printf("|                                                          |\n");
-    printf("|  FINANCE & BILLS                                        |\n");
-    printf("|  5. Electricity      6. Water                           |\n");
-    printf("|  7. Salary           8. Expenses                        |\n");
+    printf("|            FINANCE & BILLS                               |\n");
+    printf("|  5. Electricity      6. Water                            |\n");
+    printf("|  7. Salary           8. Expenses                         |\n");
     printf("|                                                          |\n");
-    printf("|  SERVICES                                                |\n");
-    printf("|  9. Railway         10. Hospital                        |\n");
-    printf("| 11. Medical         12. Parking                         |\n");
+    printf("|             SERVICES                                     |\n");
+    printf("|  9. Railway         10. Hospital                         |\n");
+    printf("| 11. Medical         12. Parking                          |\n");
     printf("|                                                          |\n");
-    printf("|  OTHER                                                   |\n");
+    printf("|               OTHER                                      |\n");
     printf("| 13. ATM              14. Supermarket                     |\n");
     printf("| 15. Restaurant       16. Sample Examination              |\n");
     printf("|                                                          |\n");
-    printf("|  0. Exit                                                |\n");
+    printf("|  0. Exit                                                 |\n");
     printf("+----------------------------------------------------------+\n");
 }
 
