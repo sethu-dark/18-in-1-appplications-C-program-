@@ -1912,9 +1912,9 @@ void banner()
     printf("\n");
     printf("+----------------------------------------------------------+\n");
     printf("|                                                          |\n");
-    printf("|                 WELCOME TO SMART LIFE                   |\n");
+    printf("|                 WELCOME TO SMART LIFE                    |\n");
     printf("|                                                          |\n");
-    printf("|             YOUR SIMPLE DIGITAL ASSISTANT               |\n");
+    printf("|             YOUR SIMPLE DIGITAL ASSISTANT                |\n");
     printf("|                                                          |\n");
     printf("+----------------------------------------------------------+\n");
     printf("\nStarting Smart Life...\n\n");
